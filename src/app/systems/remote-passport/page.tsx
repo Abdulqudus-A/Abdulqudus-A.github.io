@@ -10,7 +10,7 @@ import { docNumber } from "../../../content/site";
 
 const title = "A passport application without the embassy";
 const dek =
-  "A reference design for taking passport applications from citizens abroad, entirely online. The hard part is not the form. It is deciding that the person holding the phone is the person in the record, when no official will ever see them.";
+  "Based on a remote e-passport platform I built: taking passport applications from citizens abroad, entirely online. The hard part is not the form. It is deciding that the person holding the phone is the person in the record, when no official will ever see them.";
 
 export const metadata: Metadata = {
   title,
@@ -115,7 +115,7 @@ export default function RemotePassportDoc() {
             <dl className="meta">
               <div>
                 <dt className="label">Type</dt>
-                <dd className="data">Reference design</dd>
+                <dd className="data">Design based on shipped work</dd>
               </div>
               <div>
                 <dt className="label">Basis</dt>
