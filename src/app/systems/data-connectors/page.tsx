@@ -10,7 +10,7 @@ import { docNumber } from "../../../content/site";
 
 const title = "Connectors that survive other people’s APIs";
 const dek =
-  "A reference design for loading marketing and ads data from many third-party platforms into one warehouse, so that one report can cover every source.";
+  "Based on connectors I built on contract: loading marketing and ads data from many third-party platforms into one warehouse, so that one report can cover every source.";
 
 export const metadata: Metadata = {
   title,
@@ -75,7 +75,7 @@ export default function DataConnectorsDoc() {
             <dl className="meta">
               <div>
                 <dt className="label">Type</dt>
-                <dd className="data">Reference design</dd>
+                <dd className="data">Design based on shipped work</dd>
               </div>
               <div>
                 <dt className="label">Stack</dt>
