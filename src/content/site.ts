@@ -30,7 +30,7 @@ export const lede = [
 export const figures: { label: string; value: string }[] = [
   { label: "Registration downtime, after the retry design", value: "−50%" },
   { label: "Services moved to one session model", value: "8+" },
-  { label: "Pull requests across 16 repositories since 2024", value: "500+" },
+  { label: "Registrations processed by the platforms I work on", value: "50M+" },
 ];
 
 export const facts: { label: string; value: string }[] = [
@@ -75,8 +75,8 @@ export const designDocs: DesignDoc[] = [
     slug: "remote-passport",
     title: "A passport application without the embassy",
     summary:
-      "A reference design for taking passport applications from citizens abroad, entirely online: liveness the server can trust, a face comparison with three outcomes instead of two, and an officer deciding the cases the system will not decide alone.",
-    context: "Reference design",
+      "Based on a remote e-passport platform I built. Passport applications from citizens abroad, entirely online: liveness the server can trust, a face comparison with three outcomes instead of two, and an officer deciding the cases the system will not decide alone.",
+    context: "Based on shipped work",
     tags: ["Identity", "Biometrics"],
     published: true,
   },
@@ -93,8 +93,8 @@ export const designDocs: DesignDoc[] = [
     slug: "data-connectors",
     title: "Connectors that survive other people’s APIs",
     summary:
-      "A reference design for loading marketing and ads data from many third-party platforms into one warehouse, so that one report can cover every source: pagination, rate limits, retries and schema changes on the other side.",
-    context: "Reference design",
+      "Based on connectors I built on contract. Marketing and ads data from many third-party platforms loaded into one warehouse, so that one report can cover every source: pagination, rate limits, retries and schema changes on the other side.",
+    context: "Based on shipped work",
     tags: ["Data pipelines", "BigQuery"],
     published: true,
   },
