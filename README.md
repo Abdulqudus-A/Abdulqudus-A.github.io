@@ -39,4 +39,4 @@ NEXT_PUBLIC_SITE_URL=https://example.com npm run build
 
 - Every number and every named client must be something that can be sourced and explained in an interview.
 - Docs about an employer's or client's system stay at the level of patterns: no service names, endpoints, business rules, thresholds or timings.
-- A doc labelled "Reference design" is an original design for a class of problem. It does not describe a client's system.
+- A doc labelled "Based on shipped work" is my own design for a system I built for an employer or client. It does not describe their system.
